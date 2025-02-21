@@ -8,6 +8,10 @@
 
 <img src="https://github.com/user-attachments/assets/430b593e-e64d-42fb-8a03-ee45c6ef5515" width="300">
 
+<p align="center">
+  <img src="https://github.com/usuario/repositorio/wiki/nombre-de-la-imagen.png" width="300">
+</p>
+
 # Super Mario Bros 1
 ## Team members
 **Toni:**
