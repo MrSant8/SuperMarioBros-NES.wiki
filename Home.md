@@ -4,7 +4,7 @@
 4. The students involved (names and GitHub accounts) and their responsibilities
 5. The index of sections (right bar does not count).
 # Retro Crew Project 1: Super Mario Bros 1 (1985, Nes) 
-![](file:///C:/Users/Usuari/Downloads/Designer.jpeg)
+![_Retro Crew_](file:///C:/Users/Usuari/Downloads/Designer.jpeg)
 # Super Mario Bros 1
 ## Team members
 **Toni:**
