@@ -5,14 +5,14 @@
 5. The index of sections (right bar does not count).
 # Super Mario Bros 1 (1985, Nes) 
 ## Team members
-Toni:
+**Toni:**
 
 * **Github**: [ToniLlovera](https://github.com/ToniLlovera)
 
 * _Code/Design_
 
 
-**Sergi**:
+**Sergi:**
 
 * **Github**: [Sergi Santiago](https://github.com/MrSant8)
 
