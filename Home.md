@@ -7,20 +7,20 @@
 ## Team members
 Toni:
 
-* Github: [ToniLlovera](https://github.com/ToniLlovera)
+* **Github**: [ToniLlovera](https://github.com/ToniLlovera)
 
 * _Code/Design_
 
 
-Sergi:
+**Sergi**:
 
-* **Github: [Sergi Santiago](https://github.com/MrSant8)
+* **Github**: [Sergi Santiago](https://github.com/MrSant8)
 
 * _Code/Design_
 
-Jana:
+**Jana:**
 
-* Github: [Jana Puig](https://github.com/JanaPuig)
+* **Github**: [Jana Puig](https://github.com/JanaPuig)
 
 * _Code/Design_
 
