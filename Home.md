@@ -6,8 +6,8 @@
 ## Super Mario Bros 1 (1985, Nes) 
 ## Team members
 Toni:
->* 
->* 
+* 
+* 
 Sergi:
 >* 
 >* 
