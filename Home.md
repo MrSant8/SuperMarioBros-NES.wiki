@@ -6,6 +6,8 @@
 # Retro Crew Project 1: Super Mario Bros 1 (1985, Nes) 
 ![Logo](https://github.com/user-attachments/assets/430b593e-e64d-42fb-8a03-ee45c6ef5515)
 
+<img src="https://github.com/user-attachments/assets/430b593e-e64d-42fb-8a03-ee45c6ef5515" width="300">
+
 # Super Mario Bros 1
 ## Team members
 **Toni:**
