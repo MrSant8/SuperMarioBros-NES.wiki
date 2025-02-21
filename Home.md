@@ -13,11 +13,17 @@ Toni:
 
 
 Sergi:
->* 
->* 
+
+* Github: [Sergi Santiago](https://github.com/MrSant8)
+
+* _Code/Design_
+
 Jana:
->* 
->* 
+
+* Github: [Jana Puig](https://github.com/JanaPuig)
+
+* _Code/Design_
+
 ## Index
 
 
