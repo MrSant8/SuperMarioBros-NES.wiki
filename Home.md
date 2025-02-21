@@ -9,7 +9,7 @@ Toni:
 * 
 * 
 
-\nSergi:
+Sergi:
 >* 
 >* 
 Jana:
