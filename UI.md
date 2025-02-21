@@ -1,0 +1,3 @@
+- Workflow of menus: intro, high scores, end game, etc.
+- HUD Analysis: each area of the in-game UI should be explained.
+- Sprite sheet of all the UI elements: typos, buttons, bars, icons, etc.
