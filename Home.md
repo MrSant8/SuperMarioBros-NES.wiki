@@ -10,9 +10,12 @@
 <img src="https://github.com/user-attachments/assets/430b593e-e64d-42fb-8a03-ee45c6ef5515" width="300">
 </p>
 
-# Game Title
+# Game Description
 ![title](https://github.com/user-attachments/assets/401f2ea5-282c-440a-8e75-47558b26659a)
 _Super Mario Bros 1 [Nes]_
+
+# Game Title
+
 ## Team members
 **Toni:**
 
