@@ -1,8 +1,3 @@
-1. Game title (hecho)
-2. Description Game
-3. Game picture
-4. The students involved (names and GitHub accounts) and their responsibilities
-5. The index of sections (right bar does not count).
 # Retro Crew Project 1: Super Mario Bros 1 (1985, Nes) 
 <img src="https://github.com/user-attachments/assets/430b593e-e64d-42fb-8a03-ee45c6ef5515" width="300">
 
