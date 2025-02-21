@@ -6,8 +6,11 @@
 ## Super Mario Bros 1 (1985, Nes) 
 ## Team members
 Toni:
-* 
-* 
+
+* Github: [ToniLlovera](https://github.com/ToniLlovera)
+
+* Code/Design
+
 
 Sergi:
 >* 
