@@ -9,7 +9,7 @@ Toni:
 
 * Github: [ToniLlovera](https://github.com/ToniLlovera)
 
-* Code/Design
+* _Code/Design_
 
 
 Sergi:
