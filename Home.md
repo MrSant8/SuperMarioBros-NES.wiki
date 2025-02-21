@@ -16,6 +16,8 @@ _Super Mario Bros 1 [Nes]_
 
 ## Game Description
 
+Super Mario Bros. is a platform video game developed by Nintendo in 1985. It is a platform game in which Mario and his brother Luigi must rescue Princess Peach, who has been kidnapped by Bowser, the king of the Koopas. Through eight levels, players face enemies and obstacles in the Mushroom Kingdom, controlling one of the two plumbers on their mission to free the kingdom and restore order. The game ends when players defeat Bowser in his final castle and rescue Princess Peach. However, after completing the game, the adventure can restart with increased difficulty, allowing players to continue playing until they lose all their lives.
+
 ## Team members
 **Toni:**
 
