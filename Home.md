@@ -11,6 +11,8 @@
 </p>
 
 # Super Mario Bros 1
+![title](https://github.com/user-attachments/assets/401f2ea5-282c-440a-8e75-47558b26659a)
+
 ## Team members
 **Toni:**
 
