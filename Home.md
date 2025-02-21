@@ -8,7 +8,8 @@
 Toni:
 * 
 * 
-#Sergi:
+
+\nSergi:
 >* 
 >* 
 Jana:
