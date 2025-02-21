@@ -12,7 +12,7 @@
 
 # Game Title
 ![title](https://github.com/user-attachments/assets/401f2ea5-282c-440a-8e75-47558b26659a)
-_Super Mario Bros 1 [nes]_
+_Super Mario Bros 1 [Nes]_
 ## Team members
 **Toni:**
 
