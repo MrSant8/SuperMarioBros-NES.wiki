@@ -14,7 +14,7 @@ Toni:
 
 Sergi:
 
-* Github: [Sergi Santiago](https://github.com/MrSant8)
+* **Github: [Sergi Santiago](https://github.com/MrSant8)
 
 * _Code/Design_
 
