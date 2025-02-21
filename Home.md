@@ -24,6 +24,6 @@ Jana:
 
 * _Code/Design_
 
-## Index
+## [Index](https://github.com/MrSant8/SuperMarioBros-NES/wiki/Index)
 
 
