@@ -44,6 +44,6 @@ Super Mario Bros. is a platform video game developed by Nintendo in 1985. It is 
 3. UI
 4. Audio
 5. Art
-6. External links
+6. [External Links](https://github.com/MrSant8/SuperMarioBros-NES/wiki/Ext)
 
 
