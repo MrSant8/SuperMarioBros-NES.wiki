@@ -6,8 +6,6 @@
 <em>Retro Crew logo</em>
 </p>
 
-_Retro Crew logo_
-
 ## Game Title
 ![title](https://github.com/user-attachments/assets/401f2ea5-282c-440a-8e75-47558b26659a)
 _Super Mario Bros 1 [Nes]_
