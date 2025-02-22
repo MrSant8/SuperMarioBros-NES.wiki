@@ -1,6 +1,14 @@
 # Retro Crew Project 1: Super Mario Bros 1 (1985, Nes) 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/430b593e-e64d-42fb-8a03-ee45c6ef5515" width="300" alt="Retro Crew logo">
+  _Retro Crew logo_
+</p>
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/430b593e-e64d-42fb-8a03-ee45c6ef5515" width="300">
+</p>
+
+<p align="center">
+  _Retro Crew logo_
 </p>
 
 ## Game Title
