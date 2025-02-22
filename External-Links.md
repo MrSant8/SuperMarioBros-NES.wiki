@@ -3,3 +3,7 @@
 * Contributors to Wikimedia projects. (2025, 27 enero). Super Mario Bros. Viquipèdia, L’enciclopèdia Lliure. [https://ca.wikipedia.org/wiki/Super_Mario_Bros.](https://ca.wikipedia.org/wiki/Super_Mario_Bros.)
 
 * Super Mario Bros. (1985) - MobyGames. (s. f.). MobyGames. [https://www.mobygames.com/game/7298/super-mario-bros/](https://www.mobygames.com/game/7298/super-mario-bros/)
+
+* Sikus, Sikus, & Sikus. (2020, 24 marzo). Historia de un género : Plataformas. Game Museum - Blog, Podcast y Canal de Youtube, Donde Se Rinde Homenaje A Aquellos Juegos Que Alegraron Nuestras Infancias. [https://gamemuseum.es/historia-genero-plataformas/?utm_source](https://gamemuseum.es/historia-genero-plataformas/?utm_source)
+
+* colaboradores de Wikipedia. (2025, 11 febrero). Videojuego de plataformas. Wikipedia, la Enciclopedia Libre. [https://es.wikipedia.org/wiki/Videojuego_de_plataformas?utm_source](https://es.wikipedia.org/wiki/Videojuego_de_plataformas?utm_source)
