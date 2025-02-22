@@ -6,4 +6,4 @@
 
 * Sikus, Sikus, & Sikus. (2020, 24 marzo). Historia de un género : Plataformas. Game Museum - Blog, Podcast y Canal de Youtube, Donde Se Rinde Homenaje A Aquellos Juegos Que Alegraron Nuestras Infancias. [https://gamemuseum.es/historia-genero-plataformas/?utm_source](https://gamemuseum.es/historia-genero-plataformas/?utm_source)
 
-* colaboradores de Wikipedia. (2025, 11 febrero). Videojuego de plataformas. Wikipedia, la Enciclopedia Libre. [https://es.wikipedia.org/wiki/Videojuego_de_plataformas?utm_source](https://es.wikipedia.org/wiki/Videojuego_de_plataformas?utm_source)
+* Colaboradores de Wikipedia. (2025, 11 febrero). Videojuego de plataformas. Wikipedia, la Enciclopedia Libre. [https://es.wikipedia.org/wiki/Videojuego_de_plataformas?utm_source](https://es.wikipedia.org/wiki/Videojuego_de_plataformas?utm_source)
