@@ -12,3 +12,5 @@ The genre's origins was in 1981 when the first arcade's games  where published l
 _Super Mario Bros is a side-scrolling platform video game_
 
 ## Similar games
+
+[https://www.elespanol.com/elandroidelibre/aplicaciones/juegos/20161211/juegos-inspirados-mario-bros-probar-hoy-mismo/177482833_0.html](https://www.elespanol.com/elandroidelibre/aplicaciones/juegos/20161211/juegos-inspirados-mario-bros-probar-hoy-mismo/177482833_0.html)
