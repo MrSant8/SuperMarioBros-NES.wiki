@@ -2,6 +2,8 @@
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/430b593e-e64d-42fb-8a03-ee45c6ef5515" width="300" alt="Retro Crew logo">
+<br>
+_Retro Crew logo_
 </p>
 
 _Retro Crew logo_
