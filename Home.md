@@ -9,7 +9,7 @@ _Super Mario Bros 1 [Nes]_
 
 ## Game Description
 
-Super Mario Bros is a plataforma video game desenvoluped by Nintendo in 1985. In it, Mario and his brother Lugi have to rescue Princess Peach, who has been kidnapped by Bowser, the Koopas' king. To do so, they must journey through eight worlds filled with enemies, obstacles, and hidden shortcuts. Each level has different enemies, you can find coins, teleportation zones "_Warp Zones_" and the flagpole at the end, where the higher you jump the more points you earn.
+Super Mario Bros is a plataforma video game desenvoluped by [Nintendo](https://es.wikipedia.org/wiki/Nintendo) in 1985. In it, Mario and his brother Lugi have to rescue Princess Peach, who has been kidnapped by Bowser, the Koopas' king. To do so, they must journey through eight worlds filled with enemies, obstacles, and hidden shortcuts. Each level has different enemies, you can find coins, teleportation zones "_Warp Zones_" and the flagpole at the end, where the higher you jump the more points you earn.
 
 Players can collect ítems to aid them in their mission: the Super Mushroom increases Mario's size and durability, the Fire Flower allows him to throw fireballs, and the Starman grants temporary invincibility.Throughout the game, players face a impostor Bowser in each castle before reaching the final showdown with Bowser.
 
