@@ -4,7 +4,7 @@
 <img src="https://github.com/user-attachments/assets/430b593e-e64d-42fb-8a03-ee45c6ef5515" width="300" alt="Retro Crew logo">
 </p>
 
-_                                                          Retro Crew logo_
+_Retro Crew logo_
 
 ## Game Title
 ![title](https://github.com/user-attachments/assets/401f2ea5-282c-440a-8e75-47558b26659a)
