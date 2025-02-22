@@ -9,4 +9,4 @@ The genre's origins was in 1981 when the first arcade's games  where published l
 
 <img src="https://github.com/user-attachments/assets/977052bf-80eb-4bff-b83f-bd646c1e7413" width="300">
 
-_Super Mario Bros. is a side-scrolling platform video game_
+_Super Mario Bros is a side-scrolling platform video game_
