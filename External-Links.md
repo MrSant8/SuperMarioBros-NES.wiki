@@ -7,3 +7,7 @@
 * Sikus, Sikus, & Sikus. (2020, 24 marzo). Historia de un género : Plataformas. Game Museum - Blog, Podcast y Canal de Youtube, Donde Se Rinde Homenaje A Aquellos Juegos Que Alegraron Nuestras Infancias. [https://gamemuseum.es/historia-genero-plataformas/?utm_source](https://gamemuseum.es/historia-genero-plataformas/?utm_source)
 
 * Colaboradores de Wikipedia. (2025, 11 febrero). Videojuego de plataformas. Wikipedia, la Enciclopedia Libre. [https://es.wikipedia.org/wiki/Videojuego_de_plataformas?utm_source](https://es.wikipedia.org/wiki/Videojuego_de_plataformas?utm_source)
+
+* Peñalba, I. (2016, 11 diciembre). 3 juegos inspirados en Mario Bros que tienes que probar hoy mismo. El Español. [https://www.elespanol.com/elandroidelibre/aplicaciones/juegos/20161211/juegos-inspirados-mario-bros-probar-hoy-mismo/177482833_0.html](https://www.elespanol.com/elandroidelibre/aplicaciones/juegos/20161211/juegos-inspirados-mario-bros-probar-hoy-mismo/177482833_0.html)
+
+* Contributors to Lep’s World Wiki. (s. f.). LEp’s World (Game). Lep’s World Wiki. [https://leps-world.fandom.com/wiki/Lep%27s_World_(Game)](https://leps-world.fandom.com/wiki/Lep%27s_World_(Game))
