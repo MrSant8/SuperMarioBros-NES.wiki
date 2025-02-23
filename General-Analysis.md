@@ -13,21 +13,25 @@ _Super Mario Bros is a side-scrolling platform video game_
 
 ## Similar games
 
-- 
+- Andrio’s World is a 2D plataform video game. Players have to journey trough some levels they fight against enemies, pass obstacles and collect items to improve abilities. The objective is to reach the end of each stage while avoiding or defeating enemies by jumping above them, similar to Super Mario Bros. The game's design, including its environments and mechanics, closely resembles Super Mario Bros.
+
 <img src="https://github.com/user-attachments/assets/8b4f2cde-0ed8-409e-9b98-0b6778abf70f" width="300">
 
 _Andrio’s World level_
 
 
 
-- 
+- Super Adventure World is a 2D platform clearly inspired by the original Super Mario Bros. The gameplay consists of running, jumping, and even throwing fireballs after collecting a fire flower, just like in Mario. Also, at the end of each level there is a flagpole. Additionally, once the players move forward in a level, they can not go back, replicating a key mechanic from Super Mario Bros.
+
 <img src="https://github.com/user-attachments/assets/b5f7333f-9152-4130-b034-9b3334d78ba6" width="300">
 
 _Super Adventure World level_
 
 
 
-- 
+- Lep's World is a 2D side-scrolling platform video game. Each level has enemies and items (pots of gold) that can be collected to unlock characters or temporary power-ups. The game also features a section with daily missions and it  generates levels randomly.
+This game is inspired by Super Mario Bros, in its gameplay and level's desing. In the game, the players also have to collect coins, have to fight against basic enemies, different level enviroments, and classic platforming mechanics.
+
 <img src="https://github.com/user-attachments/assets/5febb75e-8541-4860-9d33-645265762ab7" width="300">
 
 _Lep's World level_
