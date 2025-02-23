@@ -13,7 +13,7 @@ _Super Mario Bros is a side-scrolling platform video game_
 
 ## Similar games
 
-- Andrio’s World is a 2D plataform video game. Players have to journey trough some levels they fight against enemies, pass obstacles and collect items to improve abilities. The objective is to reach the end of each stage while avoiding or defeating enemies by jumping above them, similar to Super Mario Bros. The game's design, including its environments and mechanics, closely resembles Super Mario Bros.
+- [Andrio’s World](https://mario-android-free.andro.io/) is a 2D plataform video game. Players have to journey trough some levels they fight against enemies, pass obstacles and collect items to improve abilities. The objective is to reach the end of each stage while avoiding or defeating enemies by jumping above them, similar to Super Mario Bros. The game's design, including its environments and mechanics, closely resembles Super Mario Bros.
 
 <img src="https://github.com/user-attachments/assets/8b4f2cde-0ed8-409e-9b98-0b6778abf70f" width="300">
 
