@@ -8,3 +8,5 @@ objects into subcategories: player characters, non-player characters, room objec
 objects, etc.
 - Controls: Describe the user controls and how these relate to user actions
 (keyboard/mouse/gamepad)
+
+## Narrative structure
