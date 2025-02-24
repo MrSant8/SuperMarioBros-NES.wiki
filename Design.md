@@ -39,7 +39,7 @@ _Super Mario Bros 1, The message of the castle: the mission is not over_
 ## Analysis of each level
 All the analysis is in this section are from World 1-1.
 
-## Difficulty
+### Difficulty
 Level 1-1 is designed to introduce players to the game mechanics and is relatively easy. It has a low difficulty to help players learn basic controls, like jumping, running, and interacting with blocks. 
 
 ### Enemies
