@@ -49,5 +49,5 @@ After completing the game, players can restart it to experience an increase in d
 
 
 
-|  |
+|---|
 | **We don't own any of the information or images of this wiki. Last Resort and all of the content used for the wiki is property of SNK. Every piece of content is used and can be used by anyone for non-commercial projects.** |
