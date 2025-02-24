@@ -15,6 +15,7 @@ Super Mario Bros has a simple but effective narrative. The story develops throug
 - Implicit Narrative: Although there are no cinematics and extensive dialogue, the story develops through level progression and the character’s challenges. The main mission is to rescue Princess Peach from Bowser which is understood by the game's structure and the fights against the enemies. 
 
 <img src="https://github.com/user-attachments/assets/cc034211-90d9-4a7a-bf7a-e10f5a94fee4" width="300">
+
 _Super Mario Bros. Mario fighting against Bowser_
 
 
@@ -33,7 +34,6 @@ _Super Mario Bros 1. Aquatic World_
 - Rewards and Missions: Each time the players complete a castle, they discover that the princess is in another one. This creates a constant motivation and reinforces the urgency of rescuing her.
 
 <img src="https://github.com/user-attachments/assets/83b1adb7-f567-48b9-8f9d-67a8916b7958" width="300">
-
 _Super Mario Bros 1. The message of the castle: the mission is not over_
 
 ## Analysis of each level
