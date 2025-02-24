@@ -35,3 +35,5 @@ This game is inspired by Super Mario Bros, in its gameplay and level's desing. I
 <img src="https://github.com/user-attachments/assets/5febb75e-8541-4860-9d33-645265762ab7" width="300">
 
 _Lep's World level_
+
+## History of the game
