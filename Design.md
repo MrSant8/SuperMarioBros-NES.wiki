@@ -37,7 +37,10 @@ _Super Mario Bros 1, Aquatic 1-1_
 _Super Mario Bros 1, The message of the castle: the mission is not over_
 
 ## Analysis of each level
-All the items and enemies analyzed in this section are from World 1-1 
+All the analysis is in this section are from World 1-1.
+
+## Difficulty
+Level 1-1 is designed to introduce players to the game mechanics and is relatively easy. It has a low difficulty to help players learn basic controls, like jumping, running, and interacting with blocks. 
 
 ### Enemies
 |**Sprite**     |**Name**      | **Points earned**     | **Damage**     |
@@ -52,6 +55,8 @@ All the items and enemies analyzed in this section are from World 1-1
 | ![Coin_SMB_sprite](https://github.com/user-attachments/assets/fced40fc-a247-4ed3-a7e5-f5fce594db0e) |   Coin  |   200 points  |   Player can collect 100 of these to obtain an extra life |
 | ![Fire_Flower_SMB_sprite](https://github.com/user-attachments/assets/3e63635f-f333-4d63-a823-75c64405e187) |   Fire Flower  |   1000 points |   It allows the player to throw fireballs temporarily |
 | ![Starman_SMB_sprite](https://github.com/user-attachments/assets/905c0372-cd5d-401e-9588-c9d0bd4606be) |   Starman  |   1000 points |   It grants the player temporary invincibility |
+
+
 
 <table>
   <tr>
