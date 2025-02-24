@@ -10,6 +10,15 @@ objects, etc.
 (keyboard/mouse/gamepad)
 
 ## Narrative structure
+Super Mario Bros has a simple but effective narrative. The story develops through gameplay and level design. The essential elements of the storytelling are:
+
+- Implicit Narrative: Although there are no cinematics and extensive dialogue, the story develops through level progression and the character’s challenges. The main mission is to rescue Princess Peach from Bowser which is understood by the game's structure and the fights against the enemies. 
+
+- Level Design: As the players progress, the levels become progressively more difficult. The first level is designed so that the players intuitively learn Mario's mechanics without the need for explicit instructions. This allows gameplay and narrative to integrate naturally.
+
+- Progression and Atmosphere: The different levels and worlds introduce new challenges and themes, reflecting Mario's journey through the Mushroom Kingdom to rescue the princess.
+
+- Rewards and Missions: Each time the players complete a castle, they discover that the princess is in another one. This creates a constant motivation and reinforces the urgency of rescuing her.
 
 
 <table>
