@@ -21,7 +21,7 @@ _Andrio’s World level_
 
 
 
-- Super Adventure World is a 2D platform clearly inspired by the original Super Mario Bros. The gameplay consists of running, jumping, and even throwing fireballs after collecting a fire flower, just like in Mario. Also, at the end of each level there is a flagpole. Additionally, once the players move forward in a level, they can not go back, replicating a key mechanic from Super Mario Bros.
+- [Super Adventure World](https://download.cnet.com/es/nobi-s-world-super-jungle-adventure-2019/3000-2097_4-78348291.html) is a 2D platform clearly inspired by the original Super Mario Bros. The gameplay consists of running, jumping, and even throwing fireballs after collecting a fire flower, just like in Mario. Also, at the end of each level there is a flagpole. Additionally, once the players move forward in a level, they can not go back, replicating a key mechanic from Super Mario Bros.
 
 <img src="https://github.com/user-attachments/assets/b5f7333f-9152-4130-b034-9b3334d78ba6" width="300">
 
