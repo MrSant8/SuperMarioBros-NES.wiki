@@ -11,3 +11,7 @@
 * Peñalba, I. (2016, 11 diciembre). 3 juegos inspirados en Mario Bros que tienes que probar hoy mismo. El Español. [https://www.elespanol.com/elandroidelibre/aplicaciones/juegos/20161211/juegos-inspirados-mario-bros-probar-hoy-mismo/177482833_0.html](https://www.elespanol.com/elandroidelibre/aplicaciones/juegos/20161211/juegos-inspirados-mario-bros-probar-hoy-mismo/177482833_0.html)
 
 * Contributors to Lep’s World Wiki. (s. f.). LEp’s World (Game). Lep’s World Wiki. [https://leps-world.fandom.com/wiki/Lep%27s_World_(Game)](https://leps-world.fandom.com/wiki/Lep%27s_World_(Game))
+
+* El sitio oficial de Super MarioTM – Historia. (s. f.). [https://mario.nintendo.com/es/history/](https://mario.nintendo.com/es/history/](https://mario.nintendo.com/es/history/](https://mario.nintendo.com/es/history/)
+
+* Wiki, C. T. M. (s. f.). Super Mario Bros. Mario Wiki. [https://mario.fandom.com/wiki/Super_Mario_Bros.#Enemies](https://mario.fandom.com/wiki/Super_Mario_Bros.#Enemies)
