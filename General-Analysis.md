@@ -29,7 +29,7 @@ _Super Adventure World level_
 
 
 
-- Lep's World is a 2D side-scrolling platform video game. Each level has enemies and items (pots of gold) that can be collected to unlock characters or temporary power-ups. The game also features a section with daily missions and it  generates levels randomly.
+- [Lep's World](https://leps-world.fandom.com/wiki/Lep%27s_World_(Game)) is a 2D side-scrolling platform video game. Each level has enemies and items (pots of gold) that can be collected to unlock characters or temporary power-ups. The game also features a section with daily missions and it  generates levels randomly.
 This game is inspired by Super Mario Bros, in its gameplay and level's desing. In the game, the players also have to collect coins, have to fight against basic enemies, different level enviroments, and classic platforming mechanics.
 
 <img src="https://github.com/user-attachments/assets/5febb75e-8541-4860-9d33-645265762ab7" width="300">
