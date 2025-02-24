@@ -28,7 +28,7 @@ _Super Mario Bros 1. World 1-1_
 
 <img src="https://github.com/user-attachments/assets/2f654953-e070-49fe-90b9-05f2adef5fcd" width="300">
 
-_Super Mario Bros 1. Aquatic Wordl_
+_Super Mario Bros 1. Aquatic World_
 
 - Rewards and Missions: Each time the players complete a castle, they discover that the princess is in another one. This creates a constant motivation and reinforces the urgency of rescuing her.
 
