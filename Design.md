@@ -36,6 +36,18 @@ _Super Mario Bros 1, Aquatic 1-1_
 
 _Super Mario Bros 1, The message of the castle: the mission is not over_
 
+## Analysis of each level
+All the items and enemies analyzed in this section are from World 1-1 
+
+
+|**Sprite**     |**Name**      | **Points earned**     | **Damage**     |
+|-----|-----|-----|-----|
+| ![Goomba_SMB_sprite](https://github.com/user-attachments/assets/b8b59092-a951-4a8f-8110-9a0740b6c300) |   Goomba  |   100  |   1 life |
+|![SMB_Koopa_Troopa_sprite](https://github.com/user-attachments/assets/f583d320-c823-452d-8db1-207bf5164a4e)  |   Koopa Troopa  |   100  |   1 life |
+
+
+
+
 <table>
   <tr>
     <td>
