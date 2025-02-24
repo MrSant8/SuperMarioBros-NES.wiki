@@ -22,19 +22,19 @@ _Super Mario Bros. Mario fighting against Bowser_
 - Level Design: As the players progress, the levels become progressively more difficult. The first level is designed so that the players intuitively learn Mario's mechanics without the need for explicit instructions. This allows gameplay and narrative to integrate naturally.
 
 ![](https://github.com/user-attachments/assets/95bc63d0-4fdc-4bfc-9db9-3e794b348bf5)
-_Super Mario Bros 1, World 1-1_
+_Super Mario Bros 1. World 1-1_
 
 - Progression and Atmosphere: The different levels and worlds introduce new challenges and themes, reflecting Mario's journey through the Mushroom Kingdom to rescue the princess.
 
 <img src="https://github.com/user-attachments/assets/2f654953-e070-49fe-90b9-05f2adef5fcd" width="300">
 
-_Super Mario Bros 1, Aquatic 1-1_
+_Super Mario Bros 1. Aquatic Wordl_
 
 - Rewards and Missions: Each time the players complete a castle, they discover that the princess is in another one. This creates a constant motivation and reinforces the urgency of rescuing her.
 
 <img src="https://github.com/user-attachments/assets/83b1adb7-f567-48b9-8f9d-67a8916b7958" width="300">
 
-_Super Mario Bros 1, The message of the castle: the mission is not over_
+_Super Mario Bros 1. The message of the castle: the mission is not over_
 
 ## Analysis of each level
 All the analysis is in this section are from World 1-1.
