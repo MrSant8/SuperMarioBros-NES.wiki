@@ -33,6 +33,7 @@ _Super Mario Bros 1. Aquatic World_
 - Rewards and Missions: Each time the players complete a castle, they discover that the princess is in another one. This creates a constant motivation and reinforces the urgency of rescuing her.
 
 <img src="https://github.com/user-attachments/assets/83b1adb7-f567-48b9-8f9d-67a8916b7958" width="300">
+
 _Super Mario Bros 1. The message of the castle: the mission is not over_
 
 ## Analysis of each level
