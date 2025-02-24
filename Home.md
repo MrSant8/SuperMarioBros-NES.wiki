@@ -47,6 +47,6 @@ After completing the game, players can restart it to experience an increase in d
 6. [External Links](https://github.com/MrSant8/SuperMarioBros-NES/wiki/Ext)
 
 
-{| style="border: 2px solid gray; border-top-width: 4px; border-left-width: 4px; padding: 10px;"
-| We don't own any of the information or images of this wiki. Last Resort and all of the content used for the wiki is property of SNK. Every piece of content is used and can be used by anyone for non-commercial projects.
-|}
+<div style="border-top: 4px solid gray; border-left: 4px solid gray; padding: 10px; width: fit-content;">
+We don't own any of the information or images of this wiki. Last Resort and all of the content used for the wiki is property of SNK. Every piece of content is used and can be used by anyone for non-commercial projects.
+</div>
