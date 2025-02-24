@@ -56,6 +56,16 @@ Level 1-1 is designed to introduce players to the game mechanics and is relative
 | ![Fire_Flower_SMB_sprite](https://github.com/user-attachments/assets/3e63635f-f333-4d63-a823-75c64405e187) |   Fire Flower  |   1000 points |   It allows the player to throw fireballs temporarily |
 | ![Starman_SMB_sprite](https://github.com/user-attachments/assets/905c0372-cd5d-401e-9588-c9d0bd4606be) |   Starman  |   1000 points |   It grants the player temporary invincibility |
 
+### Collision layout
+|**Sprite**     |**Name**      | **Description**     |
+|-----|-----|-----|
+|![suelo](https://github.com/user-attachments/assets/84431681-951c-4ff7-8a7b-07747e849a15) |  Floor (Brown)|  The floor is where Mario moves and walks.|
+| ![escaleras azules](https://github.com/user-attachments/assets/53d8cab2-91d8-4970-bef4-79e4965a9d0a)|  Floor (Bluish)  |   The floor is where Mario moves and walks. It found in underground.  |
+|![plataforma](https://github.com/user-attachments/assets/96585496-64c0-4bca-9d6f-05cb2d17e78c) |  Platform (Brown)  |    These platforms are areas where Mario can jump and walk, but they are suspended in the air. |
+| ![paredes azules](https://github.com/user-attachments/assets/0012aa46-1b7c-4557-97c5-7709081667a5)|   Platform or wall(Bluish) | These platforms are areas where Mario can jump and walk, but they are suspended in the air. It found in underground. |
+| ![escaleras](https://github.com/user-attachments/assets/5d8d3a75-8cd9-4395-8ed2-31fb91f83264)|   Stair Block | A block that forms a staircase pattern, allowing Mario to climb to higher platforms or areas. |
+| ![pipe](https://github.com/user-attachments/assets/33b1865b-bf8a-4491-aa48-587e0466a2aa)|   Pipe | A cylindrical structure that Mario can enter to travel between different areas or hidden sections of the level. |
+|![bloque sorpresa](https://github.com/user-attachments/assets/cd28ac49-141d-469f-81b2-7790b60ed76e) |   Question Block|  A block with a question mark that, when hit from below, releases coins, power-ups, or other items. |
 
 
 <table>
