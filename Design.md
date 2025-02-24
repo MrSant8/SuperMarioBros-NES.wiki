@@ -22,7 +22,6 @@ _Super Mario Bros. Mario fighting against Bowser_
 - Level Design: As the players progress, the levels become progressively more difficult. The first level is designed so that the players intuitively learn Mario's mechanics without the need for explicit instructions. This allows gameplay and narrative to integrate naturally.
 
 ![background](https://github.com/user-attachments/assets/93304d1d-85d7-452c-8866-e5e5520780d5)
-
 _Super Mario Bros 1. World 1-1_
 
 - Progression and Atmosphere: The different levels and worlds introduce new challenges and themes, reflecting Mario's journey through the Mushroom Kingdom to rescue the princess.
