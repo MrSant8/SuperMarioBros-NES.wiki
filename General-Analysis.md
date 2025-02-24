@@ -35,11 +35,14 @@ _Lep's World level_
 ## History of the game
 - History of the game: Original creators, release date, history of versions, etc.
 
-| Go [Up](https://github.com/MrSant8/SuperMarioBros-NES/wiki/General-Analysis) or Return [Home](https://github.com/MrSant8/SuperMarioBros-NES/wiki).  
-We don't own any of the information or images of this wiki. Last Resort and all of the content used for the wiki is property of SNK. Every piece of  content is used and can be used by anyone for non-commercial projects. |
 
+<table>
+  <tr>
+    <td>
+      Go [Up](https://github.com/MrSant8/SuperMarioBros-NES/wiki/General-Analysis) or Return [Home](https://github.com/MrSant8/SuperMarioBros-NES/wiki)
+      <br><br>
+    We don't own any of the information or images of this wiki. Last Resort and all of the content used for the wiki is property of SNK. Every piece of  content is used and can be used by anyone for non-commercial projects.
+    </td>
+  </tr>
+</table>
 
-
-|---|
-|
- We don't own any of the information or images of this wiki. Last Resort and all of the content used for the wiki is property of SNK. Every piece of content is used and can be used by anyone for non-commercial projects. |
