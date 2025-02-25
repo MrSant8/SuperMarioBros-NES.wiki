@@ -1,14 +1,3 @@
-- Narrative structure: Description of the background storyline for the game
-- Analysis of each level: difficulty, items/power-ups/enemies/bosses. Collision layout.
-- Gameplay: Describe the mechanics of how the player plays the game. What rules
-does the game implement? What objects need to be defined, what events need to be
-raised, and what actions are fired for each event? It may be helpful to break the
-objects into subcategories: player characters, non-player characters, room objects
-(walls, doors), scoring/health objects (treasure, fuel pellets, first aid kits), controller
-objects, etc.
-- Controls: Describe the user controls and how these relate to user actions
-(keyboard/mouse/gamepad)
-
 ## Narrative structure
 Super Mario Bros has a simple but effective narrative. The story develops through gameplay and level design. The essential elements of the storytelling are:
 
@@ -35,6 +24,7 @@ _Super Mario Bros 1. Aquatic World_
 <img src="https://github.com/user-attachments/assets/83b1adb7-f567-48b9-8f9d-67a8916b7958" width="300">
 
 _Super Mario Bros 1. The message of the castle: the mission is not over_
+---
 
 ## Analysis of each level
 All the analysis is in this section are from World 1-1.
@@ -66,6 +56,7 @@ Level 1-1 is designed to introduce players to the game mechanics and is relative
 | ![escaleras](https://github.com/user-attachments/assets/5d8d3a75-8cd9-4395-8ed2-31fb91f83264)|   Stair Block | A block that forms a staircase pattern, allowing Mario to climb to higher platforms or areas. |
 | ![pipe](https://github.com/user-attachments/assets/33b1865b-bf8a-4491-aa48-587e0466a2aa)|   Pipe | A cylindrical structure that Mario can enter to travel between different areas or hidden sections of the level. |
 |![bloque sorpresa](https://github.com/user-attachments/assets/cd28ac49-141d-469f-81b2-7790b60ed76e) |   Question Block|  A block with a question mark that, when hit from below, releases coins, power-ups, or other items. |
+---
 
 ## Gameplay
 
