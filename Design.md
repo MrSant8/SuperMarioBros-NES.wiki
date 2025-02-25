@@ -113,8 +113,6 @@ Level 1-1 is designed to introduce players to the game mechanics and is relative
 - **Enter Key:** 
   - **Start Game or Resume:** Starts or unpauses the game.
 
----
-
 ### Gamepad Controls:
 - **D-pad/Left Stick:** 
   - **Left/Right:** Move Mario left and right.
