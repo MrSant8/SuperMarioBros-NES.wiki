@@ -35,19 +35,18 @@ _Lep's World level_
 ## History of the game
 - History of the game:  history of versions, etc.
 
-**Original Creators**
+### Original Creators
 * [Shigeru Miyamoto](https://ca.wikipedia.org/wiki/Shigeru_Miyamoto): The creator of _Super Mario Bros_. Miyamoto is a Nintendo designer who played a crucial role in shaping Mario as a character and the world of the game. He also directed the game.
 * [Takashi Tezuka](https://es.wikipedia.org/wiki/Takashi_Tezuka): Co-director and key figure in the game's development.
 * [Koji Kondo](https://es.wikipedia.org/wiki/Koji_Kondo): Composer and musician. He coposed the iconic music for the game, including the Overworld Theme.
 
-**Release Date**
+### Release Date
 * **Japan:** Released on September 13, 1985 for the Famicom (Japanese NES).
 * **North America:** It launched on October 18, 1985, as a pack-in game with the NES console.
 * **Europe:** It was released on May 15, 1987.
 * **Australia:** Released on 1987 as well.
 
-**History Of Versions**
-
+### History Of Versions
 Over the years, Super Mario Bros. has seen multiple versions, re-releases, and adaptations across various platforms. These versions not only made the game accessible to later generations but also contributed to the enduring legacy of the franchise. Below there's a list of some of these versions:
 * Super Mario Bros (NES, 1985)
 * Super Mario Bros: The Lost Levels (Famicom Disk System, 1986)
