@@ -47,6 +47,7 @@ _Lep's World level_
 * **Australia:** Released on 1987 as well.
 
 **History Of Versions**
+
 Over the years, Super Mario Bros. has seen multiple versions, re-releases, and adaptations across various platforms. These versions not only made the game accessible to later generations but also contributed to the enduring legacy of the franchise. Below is a list of some of the most important versions:
 * Super Mario Bros (NES, 1985)
 * Super Mario Bros: The Lost Levels (Famicom Disk System, 1986)
