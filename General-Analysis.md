@@ -33,8 +33,19 @@ This game is inspired by Super Mario Bros, in its gameplay and level's desing. I
 _Lep's World level_
 
 ## History of the game
-- History of the game: Original creators, release date, history of versions, etc.
+- History of the game:  history of versions, etc.
+**Original Creators**
+**Shigeru Miyamoto:** The creator of _Super Mario Bros_. Miyamoto, a Nintendo designer, played a pivotal role in shaping Mario as a character and the world of the game. He also directed the game.
+**Takashi Tezuka:** Co-director and key figure in the game's development.
+**Koji Kondo:** Composer of the iconic music for the game, including the memorable Overworld Theme.
 
+**Release Date**
+**Japan:** Super Mario Bros. was released on September 13, 1985 for the Famicom (Japanese NES).
+**North America:** It launched on October 18, 1985, as a pack-in game with the NES console.
+**Europe:** It was released on May 15, 1987.
+**Australia:** Released on 1987 as well.
+
+The game was an immediate success, helping to establish the NES as a dominant force in the home video game market.
 
 <table>
   <tr>
