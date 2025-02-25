@@ -36,9 +36,9 @@ _Lep's World level_
 - History of the game:  history of versions, etc.
 
 **Original Creators**
-* **Shigeru Miyamoto:** The creator of _Super Mario Bros_. Miyamoto is a Nintendo designer who played a crucial role in shaping Mario as a character and the world of the game. He also directed the game.
-* **Takashi Tezuka:** Co-director and key figure in the game's development.
-* **Koji Kondo:** Composer and musician. He coposed the iconic music for the game, including the Overworld Theme.
+* [Shigeru Miyamoto](https://ca.wikipedia.org/wiki/Shigeru_Miyamoto): The creator of _Super Mario Bros_. Miyamoto is a Nintendo designer who played a crucial role in shaping Mario as a character and the world of the game. He also directed the game.
+* [Takashi Tezuka](https://es.wikipedia.org/wiki/Takashi_Tezuka): Co-director and key figure in the game's development.
+* [Koji Kondo](https://es.wikipedia.org/wiki/Koji_Kondo): Composer and musician. He coposed the iconic music for the game, including the Overworld Theme.
 
 **Release Date**
 * **Japan:** Released on September 13, 1985 for the Famicom (Japanese NES).
