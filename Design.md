@@ -61,49 +61,49 @@ Level 1-1 is designed to introduce players to the game mechanics and is relative
 
 ## Gameplay
 
-*Super Mario Bros.* (1985) features straightforward yet highly effective mechanics. The player takes on the role of Mario (or Luigi in two-player mode) and progresses through a series of levels, overcoming obstacles, defeating enemies, and collecting power-ups. The core mechanics can be broken down into key actions, objects, and events:
+*Super Mario Bros.* (1985) features straightforward yet highly effective mechanics. The player controls Mario (or Luigi in two-player mode) as they progress through different levels, overcoming obstacles, defeating enemies, and collecting power-ups. The core mechanics can be broken down into key actions, objects, and events:
 
 ### Mechanics:
-- **Player Movement:** The player uses directional controls to move Mario left and right. Mario can jump, duck, and run to avoid enemies and obstacles. 
-- **Jumping:** Jumping is a fundamental action in the game, allowing Mario to navigate platforms, avoid enemies, and break blocks. The jump height is influenced by how long the jump button is held down.
-- **Power-ups:** Mario can obtain power-ups like mushrooms (to become bigger), fire flowers (to shoot fireballs), and stars (for invincibility).
-- **Enemy Interaction:** Mario can defeat enemies by either jumping on them or using fireballs if powered up. If Mario comes into contact with an enemy or falls into a pit, he loses a life.
-- **Coins:** Coins are scattered throughout each level. Collecting 100 coins grants Mario an extra life.
-- **Timer:** Each level has a time limit. If the timer runs out, Mario loses a life. Players must complete the level before the timer expires.
-- **End of Level:** Each level ends with a flagpole that Mario must reach to complete the stage. The higher Mario jumps on the flagpole, the more points are awarded.
-  
-### Objects & Events:
-- **Player Characters:** Mario and Luigi are the main playable characters. They can be powered up with mushrooms, fire flowers, and more.
-- **Non-Player Characters (NPCs):** Enemies such as Goombas, Koopa Troopas, and Piranha Plants serve as obstacles. Some enemies can be defeated, while others require careful evasion.
-- **Room Objects:**
+- **Player Movement:** The player uses directional keys to move Mario left and right. Mario can jump, crouch, and run to avoid enemies and obstacles.
+- **Jumping:** Jumping is a key action, allowing Mario to reach platforms, avoid enemies, or break blocks. The height of the jump depends on how long the jump button is held down.
+- **Power-ups:** Mario can collect power-ups such as mushrooms (to become bigger), fire flowers (to shoot fireballs), and stars (for invincibility).
+- **Enemy Interaction:** Mario can defeat enemies by jumping on them or using fireballs if powered up. If Mario collides with an enemy or falls into a pit, he loses a life.
+- **Coins:** Coins are scattered throughout the levels. Collecting 100 coins grants Mario an extra life.
+- **Timer:** Each level has a time limit. If the timer runs out before the level is completed, Mario loses a life. The player must finish the level before the timer expires.
+- **End of Level:** Each level ends with a flagpole that Mario must reach. The higher Mario jumps on the flagpole, the more points are awarded.
+
+### Objects and Events:
+- **Player Characters:** The main characters are Mario and Luigi. They can obtain power-ups like mushrooms, fire flowers, and more.
+- **Enemies:** Enemies include Goombas, Koopa Troopas, and Piranha Plants. Some enemies can be defeated, while others need to be avoided.
+- **Level Objects:**
   - **Platforms:** Areas Mario can walk or jump on.
-  - **Pipes:** Can be used to travel to different areas or hidden rooms.
-  - **Blocks:** Contain items like coins or power-ups.
-- **Scoring/Health Objects:** Coins, mushrooms, and fire flowers are items that influence the score and Mario's health.
+  - **Pipes:** Mario can enter some pipes to travel to different areas or hidden rooms.
+  - **Blocks:** These blocks contain items like coins or power-ups.
+- **Scoring/Health Objects:** Coins, mushrooms, and fire flowers affect Mario's score and health.
 - **Events:**
-  - **Player Jump Event:** Triggers the player's jump, adjusting vertical velocity.
-  - **Enemy Collision Event:** When Mario collides with an enemy, he either defeats the enemy or loses a life.
+  - **Player Jump Event:** When Mario jumps, his vertical velocity is adjusted.
+  - **Enemy Collision Event:** If Mario collides with an enemy, he either defeats the enemy or loses a life.
   - **Item Collection Event:** When Mario collects power-ups or coins, he gains corresponding benefits.
-  - **End Level Event:** When Mario reaches the flagpole, this event triggers level completion.
+  - **End of Level Event:** When Mario reaches the flagpole, the level is completed.
 
 ---
 
 ## Controls
 
-*Super Mario Bros.* supports both keyboard and gamepad controls. The basic controls allow the player to perform key actions like movement, jumping, and using power-ups:
+*Super Mario Bros.* can be played with either a keyboard or a gamepad. The basic controls allow the player to perform actions like moving, jumping, and using power-ups:
 
-### Keyboard Controls (for PC):
+### Keyboard Controls (PC):
 - **Arrow Keys:**
-  - **Left/Right Arrow:** Move Mario left or right across the screen.
-  - **Down Arrow:** Duck. Useful for avoiding low-hanging obstacles and enemies.
+  - **Left/Right Arrow:** Move Mario left or right.
+  - **Down Arrow:** Crouch. Useful for avoiding low-hanging obstacles and enemies.
   - **Up Arrow:** Enter pipes or climb certain areas.
-  
+
 - **Spacebar:** 
   - **Jump:** Press to make Mario jump. Hold longer to jump higher.
-  
+
 - **X Key (or equivalent):**
-  - **Run (if held down):** Makes Mario run faster, useful for jumping longer distances and defeating enemies.
-  
+  - **Run (if held down):** Makes Mario run faster. This is useful for jumping longer distances and defeating enemies.
+
 - **Z Key (or equivalent):**
   - **Fire (if powered up):** Shoot fireballs when Mario has the Fire Flower.
 
@@ -115,13 +115,13 @@ Level 1-1 is designed to introduce players to the game mechanics and is relative
 
 ### Gamepad Controls:
 - **D-pad/Left Stick:** 
-  - **Left/Right:** Move Mario left and right.
-  - **Down:** Duck.
-  - **Up:** Enter pipes or climb.
+  - **Left/Right:** Move Mario left or right.
+  - **Down:** Crouch.
+  - **Up:** Enter pipes or climb platforms.
 
 - **A Button:** 
   - **Jump:** Press to make Mario jump.
-  
+
 - **B Button (or X):** 
   - **Run (if held down):** Mario runs faster.
 
