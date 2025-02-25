@@ -61,30 +61,30 @@ Level 1-1 is designed to introduce players to the game mechanics and is relative
 
 ## Gameplay
 
-*Super Mario Bros.* (1985) features straightforward yet highly effective mechanics. The player controls Mario (or Luigi in two-player mode) as they progress through different levels, overcoming obstacles, defeating enemies, and collecting power-ups. The core mechanics can be broken down into key actions, objects, and events:
+*Super Mario Bros.* (1985)  contains levels and enemies that are easy to understand and remember. The player moves through different levels as Mario, or Luigi in multiplayer mode, defeating enemies and collecting different power-ups. The finer aspects of the game can be separated into key actions, objects, and events.
 
 ### Mechanics:
-- **Player Movement:** The player uses directional keys to move Mario left and right. Mario can jump, crouch, and run to avoid enemies and obstacles.
-- **Jumping:** Jumping is a key action, allowing Mario to reach platforms, avoid enemies, or break blocks. The height of the jump depends on how long the jump button is held down.
-- **Power-ups:** Mario can collect power-ups such as mushrooms (to become bigger), fire flowers (to shoot fireballs), and stars (for invincibility).
-- **Enemy Interaction:** Mario can defeat enemies by jumping on them or using fireballs if powered up. If Mario collides with an enemy or falls into a pit, he loses a life.
-- **Coins:** Coins are scattered throughout the levels. Collecting 100 coins grants Mario an extra life.
-- **Timer:** Each level has a time limit. If the timer runs out before the level is completed, Mario loses a life. The player must finish the level before the timer expires.
+- **Player Movement:** The movement keys (left or right) can be pressed to make Mario move in the respective angle. Mario is also able to jump, crouch, and run to avoid obstacles and enemies.
+- **Jumping:** One of the key actions in the game, jumping, enables Mario to break blocks, reach high platforms, and direct away from enemies. The jump height depends on how long the jump button is pressed down.
+- **Power-ups:** Mario has the ability to collect numerous power-ups such as mushrooms, fire flowers, and stars. Mushrooms enable Mario to grow bigger, fire flowers allow him to shoot fireballs and stars give Mario the ability to become invincible.
+- **Enemy Interaction:** Mario has the ability to execute enemies by utilizing fireballs when powered-up and jumping on them. A collision with an enemy or falling into a pit will result in losing a life.
+- **Coins:** Coins are spread all over the levels. When Mario collects 100 coins, they give him an extra life. 
+- **Timer:** Each level has a timer. If the timer is up and Mario has not completed the level, he loses a life. The player has to complete the level while the timer is active.
 - **End of Level:** Each level ends with a flagpole that Mario must reach. The higher Mario jumps on the flagpole, the more points are awarded.
 
 ### Objects and Events:
-- **Player Characters:** The main characters are Mario and Luigi. They can obtain power-ups like mushrooms, fire flowers, and more.
-- **Enemies:** Enemies include Goombas, Koopa Troopas, and Piranha Plants. Some enemies can be defeated, while others need to be avoided.
+- **Player Characters:** The main characters Mario and Luigi can collect power-ups such as mushrooms, fire flowers and more.
+- **Enemies:** Goombas, Koopa Troopas, and Piranha Plants are examples of enemies. Some can be defeated, while others must be evaded.
 - **Level Objects:**
-  - **Platforms:** Areas Mario can walk or jump on.
-  - **Pipes:** Mario can enter some pipes to travel to different areas or hidden rooms.
-  - **Blocks:** These blocks contain items like coins or power-ups.
-- **Scoring/Health Objects:** Coins, mushrooms, and fire flowers affect Mario's score and health.
+  - **Platforms:** Areas that Mario is able to walk or jump on.
+  - **Pipes:** Some pipes can be entered and allow Mario to reach different areas or secret rooms.
+  - **Blocks:**  Blocks that contain power-ups like coins or other items.
+- **Scoring/Health Objects:** Mario's health and score can be altered with coins, mushrooms, and fire flowers.
 - **Events:**
   - **Player Jump Event:** When Mario jumps, his vertical velocity is adjusted.
-  - **Enemy Collision Event:** If Mario collides with an enemy, he either defeats the enemy or loses a life.
-  - **Item Collection Event:** When Mario collects power-ups or coins, he gains corresponding benefits.
-  - **End of Level Event:** When Mario reaches the flagpole, the level is completed.
+  - **Enemy Collision Event:** Mario will defeat an enemy or lose a life when he collides with them.
+  - **Item Collection Event:** While collecting coins or power-ups, Mario receives benefits in return.
+  - **End of Level Event:** The level is completed when Mario touches the flagpole.
 
 ---
 
