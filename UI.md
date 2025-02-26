@@ -2,20 +2,20 @@
 - HUD Analysis: each area of the in-game UI should be explained.
 - Sprite sheet of all the UI elements: typos, buttons, bars, icons, etc.
 
-# 🎮 UI Overview – *Super Mario Bros* (NES)
+# UI Overview
 
-## 📑 Table of Contents
+## Table of Contents
 - [Workflow of Menus](#-workflow-of-menus)
 - [HUD Analysis](#-hud-analysis)
 - [Sprite Sheet of UI Elements](#-sprite-sheet-of-ui-elements)
 
 ---
 
-## 1️⃣ Workflow of Menus
+## Workflow of Menus
 
 This section outlines the flow of screens and menus from the start of the game to its completion.
 
-### 🌟 Intro Screen
+### Intro Screen
 - **Description:** Start screen featuring the game logo and the mode selection for 1 or 2 players.  
 - **Options:**  
   - `1 PLAYER GAME`  
@@ -25,7 +25,7 @@ This section outlines the flow of screens and menus from the start of the game t
 
 ---
 
-### 🏆 High Scores Screen
+### High Scores Screen
 - **Description:** Displays the list of top scores achieved.  
 - **Key Features:**  
   - Shows top scores with player initials.  
@@ -35,13 +35,13 @@ This section outlines the flow of screens and menus from the start of the game t
 
 ---
 
-### 🎮 In-Game Screen (Active HUD)
+### In-Game Screen (Active HUD)
 - **Description:** Main gameplay screen displaying all HUD elements.  
 - **Transitions:** Accessed after starting a game from the intro screen.
 
 ---
 
-### 💀 End Game Screen
+### End Game Screen
 - **Description:** Screen displayed after losing all lives or completing the game.  
 - **Main Text:** `GAME OVER`  
 - **Options:**  
@@ -51,7 +51,7 @@ This section outlines the flow of screens and menus from the start of the game t
 
 ---
 
-## 2️⃣ HUD Analysis
+## HUD Analysis
 
 The Heads-Up Display (HUD) in *Super Mario Bros* provides essential in-game information. Each section of the HUD is explained below:
 
@@ -65,18 +65,18 @@ The Heads-Up Display (HUD) in *Super Mario Bros* provides essential in-game info
 
 ---
 
-## 🎨 3️⃣ Sprite Sheet of UI Elements
+## 🎨 Sprite Sheet of UI Elements
 
 Below is the sprite sheet containing all UI elements, including typography, buttons, bars, and icons.
 
-### 🔤 Typography (NES Classic Font)
+### Typography (NES Classic Font)
 - **Description:** Iconic pixelated font used throughout the game.  
 - **Sprite Sheet:**  
   ![Typography Sprite](https://example.com/typography-sprite.png)
 
 ---
 
-### 🔘 Buttons & Icons
+### Buttons & Icons
 - **Buttons:**  
   - Start / Select  
   - Directional arrows  
@@ -89,7 +89,7 @@ Below is the sprite sheet containing all UI elements, including typography, butt
 
 ---
 
-### 📊 Bars & HUD Elements
+### Bars & HUD Elements
 - **Key Elements:**  
   - Time bar  
   - Coin counter  
@@ -99,7 +99,7 @@ Below is the sprite sheet containing all UI elements, including typography, butt
 
 ---
 
-### 📁 Full UI Sprite Sheet Download
+### Full UI Sprite Sheet Download
 🔗 [Download Full UI Sprite Sheet (PNG)](https://example.com/full-ui-spritesheet.png)
 
 ---
