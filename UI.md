@@ -20,6 +20,8 @@ This section explains how the different menus and screens are connected during t
 - **Image:**  
   ![Intro Screen](https://upload.wikimedia.org/wikipedia/en/0/03/Super_Mario_Bros._box.png)
 
+_Super Mario Bros 1. Cover_
+
 ---
 
 ### High Scores Screen
@@ -32,6 +34,7 @@ This section explains how the different menus and screens are connected during t
   
 ![Start game](https://github.com/user-attachments/assets/d3b93c96-a1fe-462a-8d53-b11746beb668)
 
+_Super Mario Bros. High Score_
 
 ---
 
@@ -44,6 +47,8 @@ This section explains how the different menus and screens are connected during t
 
 ![NES_Super_Mario_Bros](https://github.com/user-attachments/assets/e5ff01f0-4948-4eaa-a96f-1cad88bfbed6)
 
+_Super Mario Bros. HUD example_
+
 ---
 
 ### End Game Screen
@@ -55,6 +60,8 @@ This section explains how the different menus and screens are connected during t
 - **Image:**  
 
 ![Game over](https://github.com/user-attachments/assets/13663fc3-dc6c-4b96-baab-808f542bddd2)
+
+_Super Mario Bros. Game Over_
 
 ---
 
