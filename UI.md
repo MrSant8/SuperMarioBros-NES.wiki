@@ -29,7 +29,9 @@ This section explains how the different menus and screens are connected during t
   - Shows initials and scores of the top players.  
   - It automatically shows up after you lose all your lives.  
 - **Image:**  
-  ![High Scores](https://example.com/high-scores-image.png)
+  
+![Start game](https://github.com/user-attachments/assets/d3b93c96-a1fe-462a-8d53-b11746beb668)
+
 
 ---
 
@@ -38,6 +40,9 @@ This section explains how the different menus and screens are connected during t
   This is the main gameplay screen where you control Mario. The HUD shows important information like score, coins, and remaining time.  
 - **How to Access:**  
   - Appears right after selecting a game mode from the intro screen.
+- **Image:**
+
+![NES_Super_Mario_Bros](https://github.com/user-attachments/assets/e5ff01f0-4948-4eaa-a96f-1cad88bfbed6)
 
 ---
 
@@ -48,7 +53,8 @@ This section explains how the different menus and screens are connected during t
 - **Options:**  
   - Sends you back to the intro screen.  
 - **Image:**  
-  ![Game Over Screen](https://example.com/game-over-screen.png)
+
+![Game over](https://github.com/user-attachments/assets/13663fc3-dc6c-4b96-baab-808f542bddd2)
 
 ---
 
