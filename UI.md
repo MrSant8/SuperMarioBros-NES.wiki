@@ -51,7 +51,7 @@ _Super Mario Bros. HUD example_
 
 ---
 
-### End Game Screen
+### End Game Screen (Game Over)
 - **Description:**  
   Shows up after all lives are lost or after completing the game.  
 - **Main Text:** `GAME OVER`  
@@ -62,6 +62,21 @@ _Super Mario Bros. HUD example_
 ![Game over](https://github.com/user-attachments/assets/13663fc3-dc6c-4b96-baab-808f542bddd2)
 
 _Super Mario Bros. Game Over_
+
+---
+
+### End Game Screen (Victory)
+- **Description:**  
+  Appears after the player completes the final level (8-4), defeats Bowser, and rescues Princess Peach.  
+- **Main Text:** `THANK YOU MARIO! YOUR QUEST IS OVER!`  
+- **Options:**  
+  - "Continue": Option to restart the game from the beginning.
+
+  - "Exit": Option to return to the intro screen or title screen. 
+- **Image:**  
+![Finish game](https://github.com/user-attachments/assets/9ee8e1c3-a08c-4ab4-9a30-6e0fe1d5563e)
+
+_Super Mario Bros. End Game_
 
 ---
 
