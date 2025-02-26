@@ -1,22 +1,19 @@
-- Workflow of menus: intro, high scores, end game, etc.
-- HUD Analysis: each area of the in-game UI should be explained.
-- Sprite sheet of all the UI elements: typos, buttons, bars, icons, etc.
-
 # UI Overview
 
 ## Table of Contents
-- [Workflow of Menus](#-workflow-of-menus)
-- [HUD Analysis](#-hud-analysis)
-- [Sprite Sheet of UI Elements](#-sprite-sheet-of-ui-elements)
+- [Workflow of Menus](#workflow-of-menus)
+- [HUD Analysis](#hud-analysis)
+- [Sprite Sheet of UI Elements](#sprite-sheet-of-ui-elements)
 
 ---
 
 ## Workflow of Menus
 
-This section outlines the flow of screens and menus from the start of the game to its completion.
+This section explains how the different menus and screens are connected during the gameplay experience.
 
 ### Intro Screen
-- **Description:** Start screen featuring the game logo and the mode selection for 1 or 2 players.  
+- **Description:**  
+  This is the first screen players see. It shows the *Super Mario Bros* logo and lets you choose between playing solo or with a friend.  
 - **Options:**  
   - `1 PLAYER GAME`  
   - `2 PLAYER GAME`  
@@ -26,26 +23,30 @@ This section outlines the flow of screens and menus from the start of the game t
 ---
 
 ### High Scores Screen
-- **Description:** Displays the list of top scores achieved.  
+- **Description:**  
+  Displays the top scores, so players can compare how well they did.  
 - **Key Features:**  
-  - Shows top scores with player initials.  
-  - Automatically accessed after losing all lives.  
+  - Shows initials and scores of the top players.  
+  - It automatically shows up after you lose all your lives.  
 - **Image:**  
   ![High Scores](https://example.com/high-scores-image.png)
 
 ---
 
 ### In-Game Screen (Active HUD)
-- **Description:** Main gameplay screen displaying all HUD elements.  
-- **Transitions:** Accessed after starting a game from the intro screen.
+- **Description:**  
+  This is the main gameplay screen where you control Mario. The HUD shows important information like score, coins, and remaining time.  
+- **How to Access:**  
+  - Appears right after selecting a game mode from the intro screen.
 
 ---
 
 ### End Game Screen
-- **Description:** Screen displayed after losing all lives or completing the game.  
+- **Description:**  
+  Shows up after all lives are lost or after completing the game.  
 - **Main Text:** `GAME OVER`  
 - **Options:**  
-  - Return to the intro screen.  
+  - Sends you back to the intro screen.  
 - **Image:**  
   ![Game Over Screen](https://example.com/game-over-screen.png)
 
@@ -53,24 +54,25 @@ This section outlines the flow of screens and menus from the start of the game t
 
 ## HUD Analysis
 
-The Heads-Up Display (HUD) in *Super Mario Bros* provides essential in-game information. Each section of the HUD is explained below:
+The HUD (Heads-Up Display) shows important information to the player while playing. Here’s a breakdown of each part:
 
 | Element            | Description                                                      | Visual Example                                   |
 |--------------------|------------------------------------------------------------------|-------------------------------------------------|
-| **Score**          | Displays the total score earned by the player.                   | ![Score](https://example.com/score-ui.png)       |
-| **Coins**          | Shows the number of coins collected. Every 100 coins grant an extra life. | ![Coins](https://example.com/coins-ui.png)       |
-| **World**          | Indicates the current world and level (e.g., `1-1`).             | ![World](https://example.com/world-ui.png)       |
-| **Time**           | Timer counting down the time remaining to complete the level.    | ![Time](https://example.com/time-ui.png)         |
-| **Power-up State** | Displays Mario’s current state (small, Super Mario, or Fire Mario). | ![Power-up](https://example.com/powerup-ui.png)  |
+| **Score**          | Shows the player’s total score, which increases by defeating enemies, collecting coins, and finishing levels. | ![Score](https://example.com/score-ui.png)       |
+| **Coins**          | Displays how many coins have been collected. Every 100 coins give an extra life. | ![Coins](https://example.com/coins-ui.png)       |
+| **World**          | Shows the current world and level (e.g., `1-1`, `2-3`).            | ![World](https://example.com/world-ui.png)       |
+| **Time**           | A countdown timer showing how much time is left to finish the level. | ![Time](https://example.com/time-ui.png)         |
+| **Power-up State** | Shows Mario’s current power-up (Small, Super, or Fire Mario).     | ![Power-up](https://example.com/powerup-ui.png)  |
 
 ---
 
-## 🎨 Sprite Sheet of UI Elements
+## Sprite Sheet of UI Elements
 
-Below is the sprite sheet containing all UI elements, including typography, buttons, bars, and icons.
+This section shows all UI components such as fonts, buttons, bars, and icons used in the game.
 
 ### Typography (NES Classic Font)
-- **Description:** Iconic pixelated font used throughout the game.  
+- **Description:**  
+  The pixelated font used across all menus and in-game UI.  
 - **Sprite Sheet:**  
   ![Typography Sprite](https://example.com/typography-sprite.png)
 
@@ -109,7 +111,8 @@ Below is the sprite sheet containing all UI elements, including typography, butt
     <td>
       Go <a href="https://github.com/MrSant8/SuperMarioBros-NES/wiki/UI">Up</a> or Return <a href="https://github.com/MrSant8/SuperMarioBros-NES/wiki">Home</a>
       <br><br>
-    We don't own any of the information or images of this wiki. Last Resort and all of the content used for the wiki is property of SNK. Every piece of  content is used and can be used by anyone for non-commercial projects.
+      <em>Disclaimer:</em>  
+      We do not own any of the information or images used in this wiki. All content related to <strong>Super Mario Bros</strong> is the property of Nintendo. This content is used here strictly for educational purposes and non-commercial projects.
     </td>
   </tr>
 </table>
