@@ -82,15 +82,14 @@ _Super Mario Bros. End Game_
 
 ## HUD Analysis
 
-The HUD (Heads-Up Display) shows important information to the player while playing. Here’s a breakdown of each part:
+The HUD (Heads-Up Display) provides essential information to the player during gameplay. Below is a breakdown of each component:
 
-| Element            | Description                                                      | Visual Example                                   |
-|--------------------|------------------------------------------------------------------|-------------------------------------------------|
-| **Score**          | Shows the player’s total score, which increases by defeating enemies, collecting coins, and finishing levels. |  
-![Score](https://github.com/user-attachments/assets/54f4df25-c58a-4576-93b8-28682ed669a8)|
-| **Coins**          | Displays how many coins have been collected. Every 100 coins give an extra life. |![Coins](https://github.com/user-attachments/assets/ad12058c-8382-4915-92a4-caae2226c878) |
-| **World**          | Shows the current world and level (e.g., `1-1`, `2-3`).            |![World](https://github.com/user-attachments/assets/51064a44-1249-4947-af4e-1233a82668d2)|
-| **Time**           | A countdown timer showing how much time is left to finish the level. |![Time](https://github.com/user-attachments/assets/dff99894-8eaf-4c78-bb60-e31f8e23ade4) |
+| Element   | Description  | Visual Example  |
+|-----------|-------------|----------------|
+| **Score** | Displays the player's total score, which increases by defeating enemies, collecting coins, and completing levels. | ![Score](https://github.com/user-attachments/assets/54f4df25-c58a-4576-93b8-28682ed669a8) |
+| **Coins** | Shows the number of collected coins. Every 100 coins grant an extra life. | ![Coins](https://github.com/user-attachments/assets/ad12058c-8382-4915-92a4-caae2226c878) |
+| **World** | Indicates the current world and level (e.g., `1-1`, `2-3`). | ![World](https://github.com/user-attachments/assets/51064a44-1249-4947-af4e-1233a82668d2) |
+| **Time** | A countdown timer displaying the remaining time to complete the level. | ![Time](https://github.com/user-attachments/assets/dff99894-8eaf-4c78-bb60-e31f8e23ade4) |
 
 ---
 
