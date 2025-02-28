@@ -18,10 +18,6 @@ This section explains how the different menus and screens are connected during t
   - `1 PLAYER GAME`  
   - `2 PLAYER GAME`  
 - **Image:**  
-  ![Intro Screen](https://upload.wikimedia.org/wikipedia/en/0/03/Super_Mario_Bros._box.png)
-
-_Super Mario Bros 1. Cover_
-
 ![Title Screen](https://github.com/user-attachments/assets/23e95d81-2ceb-478a-b44c-86b38941fd6f)
 
 _Super Mario Bros 1. Intro Screen_
