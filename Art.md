@@ -40,7 +40,9 @@ The art of Super Mario Bros is influenced by fantasy and cartoon-like design. It
 ![enemies](https://github.com/user-attachments/assets/36cb8295-3aad-43ac-a7bc-831fdef87f1b)
 
 
-## Level art
+## Level art (World 1-1)
+
+![background](https://github.com/user-attachments/assets/93304d1d-85d7-452c-8866-e5e5520780d5)
 
 <table>
   <tr>
