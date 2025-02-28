@@ -87,7 +87,8 @@ The HUD (Heads-Up Display) shows important information to the player while playi
 | Element            | Description                                                      | Visual Example                                   |
 |--------------------|------------------------------------------------------------------|-------------------------------------------------|
 | **Score**          | Shows the player’s total score, which increases by defeating enemies, collecting coins, and finishing levels. | ![Score](https://example.com/score-ui.png)       |
-| **Coins**          | Displays how many coins have been collected. Every 100 coins give an extra life. | ![Coins](https://example.com/coins-ui.png)       |
+| **Coins**          | Displays how many coins have been collected. Every 100 coins give an extra life. | ![Coins](
+![Coins](https://github.com/user-attachments/assets/ad12058c-8382-4915-92a4-caae2226c878)       |
 | **World**          | Shows the current world and level (e.g., `1-1`, `2-3`).            | ![World](https://example.com/world-ui.png)       |
 | **Time**           | A countdown timer showing how much time is left to finish the level. | ![Time](https://example.com/time-ui.png)         |
 | **Power-up State** | Shows Mario’s current power-up (Small, Super, or Fire Mario).     | ![Power-up](https://example.com/powerup-ui.png)  |
