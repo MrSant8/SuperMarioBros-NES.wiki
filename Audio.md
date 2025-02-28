@@ -10,7 +10,7 @@
 - Star Theme: Actived when Mario gets a Starman.
 - Ending Theme: Played after defeating Bowser in World 8-4.
 
-## Efects
+## Fx
 
 https://downloads.khinsider.com/game-soundtracks/album/super-mario-bros
 
