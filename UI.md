@@ -105,19 +105,6 @@ This section shows all UI components such as fonts, buttons, bars, and icons use
 
 ---
 
-### Buttons & Icons
-- **Buttons:**  
-  - Start / Select  
-  - Directional arrows  
-- **Icons:**  
-  - 🌟 Power-Ups  
-  - 🍄 Super Mushroom  
-  - 🔥 Fire Flower  
-- **Sprite Sheet:**  
-  ![Buttons and Icons](https://example.com/buttons-icons-sprite.png)
-
----
-
 ### Bars & HUD Elements
 - **Key Elements:**  
   - Time bar  
