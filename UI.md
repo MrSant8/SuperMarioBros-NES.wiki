@@ -22,6 +22,10 @@ This section explains how the different menus and screens are connected during t
 
 _Super Mario Bros 1. Cover_
 
+![Title Screen](https://github.com/user-attachments/assets/23e95d81-2ceb-478a-b44c-86b38941fd6f)
+
+_Super Mario Bros 1. Intro Screen_
+
 ---
 
 ### High Scores Screen
