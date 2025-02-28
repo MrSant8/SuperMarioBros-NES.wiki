@@ -1,17 +1,16 @@
-- Mood analysis: analysis of the game art mood (humoristic, sci-fi, ...) along with
-concept art.
-- Sprites: All sprite sheets must be PNG with transparency: characters, items,
-explosions, etc. This should include all animations and be ordered correctly.
-- Level art: Level tileset ready to be used as a PNG.
-- Only use power of two image resolutions (256x256, 128x64, etc.).
+- Mood analysis: evaluation of the game's artistic atmosphere (comedic, futuristic, ...) along with concept art
+- Sprites: All sprite sheets should be in PNG format with transparency: characters, objects,
+explosions, etc. This must encompass all animations and be ordered properly.
+- Level art:  Level tileset ready to be used as a PNG.
+- Utilize only image resolutions that are powers of two (256x256, 128x64, etc.).
 
 ## Mood analysis and Concept Art
 
-The art of Super Mario Bros is influenced by fantasy and cartoon-like design. It conveys a light, humorous, and adventurous mood.
+The design of Super Mario Bros is inspired by fantasy and cartoonish elements. It expresses a playful, funny, and adventurous mood.
 
 ### Mood Analysis:
 
-- **Humorous**: The colors are bright, and the character animation makes the game fun and easy to enjoy. Mario has expressive behavior, and the enemies move clumsily.
+- **Humorous**: The vibrant colors and lively character animation make the game entertaining and enjoyable. Mario exhibits expressive actions, while the enemies move clumsily.
 
 - **Fantasy**: The game environment is surreal, creating a sense of wonder and exploration. The Mushroom Kingdom is a strange and magical world. There are floating platforms, pipes that lead to secret areas, and blocks with question marks that hide power-up items.
 
@@ -19,7 +18,7 @@ The art of Super Mario Bros is influenced by fantasy and cartoon-like design. It
 
 ### Influence of Concept Art:
 
-- **Character Design**: Mario has a simple design (red hat, blue overalls, mustache), making him easy to recognize and friendly. Enemies like Bowser and Goomba have a cartoonish style but still manage to look intimidating.
+- **Character Design**: Mario has a simple design (red hat, blue overalls, mustache), making him easy to recognize and friendly. Enemies like Bowser and Goomba have a cartoonish style, but still manage to look intimidating.
 
 - **Scene Art**: The levels have geometric structures and repeating patterns. The background of the game, like the blue skies, creates a fantasy atmosphere.
 
