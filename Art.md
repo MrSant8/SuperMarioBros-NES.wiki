@@ -5,6 +5,43 @@ explosions, etc. This should include all animations and be ordered correctly.
 - Level art: Level tileset ready to be used as a PNG.
 - Only use power of two image resolutions (256x256, 128x64, etc.).
 
+## Mood analysis and Concept Art
+
+The art of Super Mario Bros is influenced by fantasy and cartoon-like design. It conveys a light, humorous, and adventurous mood.
+
+### Mood Analysis:
+
+- **Humorous**: The colors are bright, and the character animation makes the game fun and easy to enjoy. Mario has expressive behavior, and the enemies move clumsily.
+
+- **Fantasy**: The game environment is surreal, creating a sense of wonder and exploration. The Mushroom Kingdom is a strange and magical world. There are floating platforms, pipes that lead to secret areas, and blocks with question marks that hide power-up items.
+
+- **Adventure**: Even though the game has a light tone, it still has an adventurous feel. The main mission is to rescue Princess Peach by traveling through different worlds with individual challenges.
+
+### Influence of Concept Art:
+
+- **Character Design**: Mario has a simple design (red hat, blue overalls, mustache), making him easy to recognize and friendly. Enemies like Bowser and Goomba have a cartoonish style but still manage to look intimidating.
+
+- **Scene Art**: The levels have geometric structures and repeating patterns. The background of the game, like the blue skies, creates a fantasy atmosphere.
+
+- **Color Palette**: The colors are warm and saturated, which gives a cozy and fun feeling, making the game feel inviting and not challenging or intimidating.
+
+
+## Sprites
+ - Mario:
+
+![mario](https://github.com/user-attachments/assets/41705982-f3dd-4ff5-b177-0b9eb918c257)
+
+- Items:
+
+![Items](https://github.com/user-attachments/assets/6a32b3d9-5935-445d-8e95-be83268e9764)
+
+- Enemies:
+
+![enemies](https://github.com/user-attachments/assets/36cb8295-3aad-43ac-a7bc-831fdef87f1b)
+
+
+## Level art
+
 <table>
   <tr>
     <td>
