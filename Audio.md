@@ -6,8 +6,6 @@ This section provides details about the **Music** and **Sound Effects (FX)** use
 
 ## Music
 
-Here is a list of all the music tracks used in the game, along with their descriptions and direct links to the files:
-
 - **[BossFight.wav](https://github.com/MrSant8/SuperMarioBros-NES/blob/main/Assets/Audio/Music/BossFight.wav)**: Intense music played during boss battles.
 - **[CastleTheme.wav](https://github.com/MrSant8/SuperMarioBros-NES/blob/main/Assets/Audio/Music/CastleTheme.wav)**: The music of Bowser's castles.
 - **[GameIntro.wav](https://github.com/MrSant8/SuperMarioBros-NES/blob/main/Assets/Audio/Music/GameIntro.wav)**: Music played during the game's introduction.
@@ -20,8 +18,6 @@ Here is a list of all the music tracks used in the game, along with their descri
 ---
 
 ## FX
-
-Here is a list of all the sound effects used in the game, along with the events that trigger them and direct links to the files:
 
 ### Mario Voices
 - **[1up.wav](https://github.com/MrSant8/SuperMarioBros-NES/blob/main/Assets/Audio/Fx/1up.wav)**: Sound played when gaining an extra life.
