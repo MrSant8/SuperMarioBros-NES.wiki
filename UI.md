@@ -18,7 +18,7 @@ This section explains how the different menus and screens are connected during t
   - `1 PLAYER GAME`  
   - `2 PLAYER GAME`  
 - **Image:**  
-![Title Screen](https://github.com/user-attachments/assets/23e95d81-2ceb-478a-b44c-86b38941fd6f)
+![Title Screen](https://github.com/user-attachments/assets/1757fb58-311e-45ae-827b-47b6df461fd8)
 
 _Super Mario Bros 1. Intro Screen_
 
