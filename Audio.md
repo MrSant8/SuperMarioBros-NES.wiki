@@ -2,6 +2,15 @@
 - FX: List the game's effects and the events that fire them.
 - Individual links to all the files in WAV and OGG format.
 
+## Music
+
+- Overworld Theme: Theme played in outdoor levels.
+- Underground Theme: Heard in underground levels.
+- Castle Theme: The music of Bowser's castles.
+- Star Theme: Actived when Mario gets a Starman.
+- Ending Theme: Played after defeating Bowser in World 8-4.
+
+## Efects
 
 https://downloads.khinsider.com/game-soundtracks/album/super-mario-bros
 
