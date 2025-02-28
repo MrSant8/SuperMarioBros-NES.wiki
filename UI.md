@@ -124,7 +124,7 @@ This section shows all UI components such as fonts, buttons, bars, and icons use
   - Coin counter  
   - Score bar  
 - **Sprite Sheet:**  
-  ![HUD Elements Sprite](https://example.com/hud-elements-sprite.png)
+![HUD Elements](https://github.com/user-attachments/assets/4ab0d990-1212-478d-b0d1-7942c931da4f)
 
 ---
 
