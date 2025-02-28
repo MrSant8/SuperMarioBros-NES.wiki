@@ -12,7 +12,6 @@
 
 ## Fx
 
-https://downloads.khinsider.com/game-soundtracks/album/super-mario-bros
 
 <table>
   <tr>
