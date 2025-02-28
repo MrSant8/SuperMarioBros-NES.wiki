@@ -101,7 +101,7 @@ This section shows all UI components such as fonts, buttons, bars, and icons use
 - **Description:**  
   The pixelated font used across all menus and in-game UI.  
 - **Sprite Sheet:**  
-  ![Typography Sprite](https://example.com/typography-sprite.png)
+![Text](https://github.com/user-attachments/assets/10cfa74d-3fe4-48af-9426-4b84b717f8a3)
 
 ---
 
