@@ -1,3 +1,10 @@
+## Table of Contents
+- [Audio](#Audio)
+  - [Music](#Music)
+  - [Fx](#Fx)
+
+---
+
 # Audio
 
 This section provides details about the **Music** and **Sound Effects (FX)** used in the game. All audio files are stored in the `Assets/Audio` folder, divided into `Music` and `Fx` subfolders.
