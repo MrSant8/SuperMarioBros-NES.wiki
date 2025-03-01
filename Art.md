@@ -1,3 +1,10 @@
+## Table of Contents
+- [Mood analysis and Concept Art](#Mood-analysis-and-Concept-Art)
+- [Sprites](#Sprites)
+- [Level art](#Level-art)
+
+---
+
 ## Mood analysis and Concept Art
 
 The design of Super Mario Bros is inspired by fantasy and cartoonish elements. It expresses a playful, funny, and adventurous mood.
@@ -33,9 +40,11 @@ The design of Super Mario Bros is inspired by fantasy and cartoonish elements. I
 ![enemies](https://github.com/user-attachments/assets/36cb8295-3aad-43ac-a7bc-831fdef87f1b)
 
 
-## Level art (_World 1-1_)
+## Level art
+
 
 ![background](https://github.com/user-attachments/assets/93304d1d-85d7-452c-8866-e5e5520780d5)
+_Super Mario Bors 1. World 1-1_
 
 <table>
   <tr>
