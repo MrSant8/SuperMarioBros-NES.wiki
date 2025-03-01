@@ -1,3 +1,10 @@
+## Table of Contents
+- [Genre](#Genre)
+- [Similar games](#Similar-games)
+- [History of the game](#History-of-the-game)
+
+---
+
 ## Genre
 [Super Mario Bros](https://ca.wikipedia.org/wiki/Super_Mario_Bros.) is a side-scrolling [platform game](https://en.wikipedia.org/wiki/Platformer). Mario moves across horizontally-scrolling in each level while jumping, running and avoiding obstacles and enemies. The game consists in going trough each level jumping around from plataform to plataform, defeating enemies and collecting  items (coins, Fire Flowers, Super Mushrooms and Starman grants). The most important aspect of the game is the precision in jumping and understanding enemies' movements. 
 
@@ -33,8 +40,6 @@ This game is inspired by Super Mario Bros, in its gameplay and level's desing. I
 _Lep's World level_
 
 ## History of the game
-- History of the game:  history of versions, etc.
-
 ### Original Creators
 * [Shigeru Miyamoto](https://ca.wikipedia.org/wiki/Shigeru_Miyamoto): The creator of _Super Mario Bros_. Miyamoto is a Nintendo designer who played a crucial role in shaping Mario as a character and the world of the game. He also directed the game.
 * [Takashi Tezuka](https://es.wikipedia.org/wiki/Takashi_Tezuka): Co-director and key figure in the game's development.
