@@ -1,9 +1,3 @@
-- Mood analysis: evaluation of the game's artistic atmosphere (comedic, futuristic, ...) along with concept art
-- Sprites: All sprite sheets should be in PNG format with transparency: characters, objects,
-explosions, etc. This must encompass all animations and be ordered properly.
-- Level art:  Level tileset ready to be used as a PNG.
-- Utilize only image resolutions that are powers of two (256x256, 128x64, etc.).
-
 ## Mood analysis and Concept Art
 
 The design of Super Mario Bros is inspired by fantasy and cartoonish elements. It expresses a playful, funny, and adventurous mood.
