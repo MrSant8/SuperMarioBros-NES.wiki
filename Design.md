@@ -1,3 +1,11 @@
+## Table of Contents
+- [Narrative structure](#Narrative-structure)
+- [Analysis of each level](#Analysis-of-each-level)
+- [Gameplay](#Gameplay)
+- [Controls](#Controls)
+
+---
+
 ## Narrative structure
 Super Mario Bros has a simple but effective narrative. The story develops through gameplay and level design. The essential elements of the storytelling are:
 
