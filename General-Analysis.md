@@ -48,12 +48,12 @@ _Lep's World level_
 
 ### History Of Versions
 Over the years, Super Mario Bros. has seen multiple versions, re-releases, and adaptations across various platforms. These versions not only made the game accessible to later generations but also contributed to the enduring legacy of the franchise. Below there's a list of some of these versions:
-* [Super Mario Bros (NES, 1985)](https://ca.wikipedia.org/wiki/Super_Mario_Bros.)
-* [Super Mario Bros: The Lost Levels (Famicom Disk System, 1986)](https://ca.wikipedia.org/wiki/Super_Mario_Bros.:_The_Lost_Levels)
-* [Super Mario Bros 2 (NES April 1988)](https://en.wikipedia.org/wiki/Super_Mario_Bros._2)
-* [Super Mario Bros 3 (NES October 1988)](https://ca.wikipedia.org/wiki/Super_Mario_Bros._3)
-* [Super Mario All-Stars (Super Nintendo Entertainment System, 1993)](https://ca.wikipedia.org/wiki/Super_Mario_All-Stars)
-* [Super Mario Bros. Deluxe (Game Boy Color, 1999)](https://ca.wikipedia.org/wiki/Super_Mario_Bros._Deluxe)
+* Super Mario Bros (NES, 1985)
+* Super Mario Bros: The Lost Levels (Famicom Disk System, 1986)
+* Super Mario Bros 2 (NES April 1988)
+* Super Mario Bros 3 (NES October 1988)
+* Super Mario All-Stars (Super Nintendo Entertainment System, 1993)
+* Super Mario Bros. Deluxe (Game Boy Color, 1999)
 * Super Mario Bros (Virtual Console)
 * Super Mario Bros. on Nintendo Switch (2020)
 * Super Mario Bros. 35th Anniversary (2020)
